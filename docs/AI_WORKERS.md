@@ -1,14 +1,19 @@
 # People and AI workers
 
-Chrono's private implementation combines human collaborators and AI execution
-assignees in the same temporal workspace. This is pre-launch product work;
-there is no public hosted service available yet.
+Assign a built-in AI worker to a live ticket alongside human collaborators.
+A worker uses role-specific skills and reports progress and results on the
+ticket. AI Explain answers questions about project changes using the event trail.
+
+Chrono is pre-launch. See the [engineering status](PROJECT_STATUS.md) for
+provider and hosting acceptance.
 
 ## A role comes ready to use
 
-Choose a profession, name the worker, authorize relevant accounts and assign a
-ticket. Team preferences and advanced matching/capacity settings are optional.
-Customers do not need to assemble a system prompt or maintain skill documents.
+Open **Workers → Add worker**, choose a profession and name the worker. Chrono
+supplies the playbook, skills and tool selection. Configure a personal provider
+key or use the managed allowance if the operator has enabled it. Assign the
+worker from the ticket's details. An administrator can authorize relevant
+accounts in **Connections**.
 
 The chooser focuses on each role's deliverable. Tool accounts are managed once
 in Connections; shared connector names are not repeated on every role card.
@@ -21,9 +26,8 @@ expected deliverables. Engineering has eight modules spanning implementation,
 review, debugging, regression coverage, repository context, frontend, backend
 and security review. The other roles have their own specialist collections.
 
-Task scheduling selects a compatible worker with capacity. A separate skill
-router selects its starting module. The worker loads additional modules from
-its own profession only when needed, keeping unrelated guidance out of context.
+A run starts with one skill module for its task. The worker loads further
+modules from its own profession as needed.
 
 ## Different roles, different tools
 
@@ -58,8 +62,10 @@ advertised as integrated.
 
 Manual assignment is the default. Optional smart scheduling matches eligible,
 unowned tickets by skills, prerequisites and available agent capacity. Human
-assignments stay with their people. Successful work completes automatically by
-default; teams can require human review before Done.
+assignments stay with their people. A successful run moves the ticket to Done
+by default. Turn on **Human review before Done** to hold the ticket in Waiting
+until someone accepts the result. Scenario branches can plan assignments, and
+execution starts only on live tickets.
 
 Worker profiles and activity show reported progress, written deliverables and
 execution history. The runtime keeps versioned task/skill context and shared
@@ -69,5 +75,5 @@ and acceptance. Automatic completion is not independent proof of factual quality
 
 ![Worker role chooser using synthetic acceptance data](../assets/workers.png)
 
-This is an implementation screenshot with synthetic data, not a public live
-deployment. See [project status](PROJECT_STATUS.md) for acceptance boundaries.
+This screenshot shows a local Chrono build with synthetic project data.
+See [project status](PROJECT_STATUS.md) for launch and provider acceptance.
