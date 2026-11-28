@@ -1,8 +1,9 @@
 # Chrono project status
 
 Updated 2026-11-04. **Pre-launch; no public SaaS deployment is available.**
-This repository contains product information and concept visuals, not deployable
-application source. The product implementation is maintained privately.
+This repository contains product documentation, screenshots from a local build,
+the shared validation contract and the Prisma data model. The application
+implementation is maintained privately.
 
 ## People and AI workers
 
@@ -113,7 +114,5 @@ Operators must configure domain/HTTPS, mail, merchant account/price, customer
 policies, hosting, database recovery and alerts, then complete Linux image,
 staging and capacity acceptance before opening registration or charging users.
 
-A service URL will be published only after deployment and acceptance. Concept
-screenshots are illustrative; they are not screenshots of a currently operating
-public SaaS. Private source, credentials and customer information are not copied
-into this showcase.
+A service URL will be published after deployment and acceptance. The showcase
+screenshots use synthetic project data in a local build.
