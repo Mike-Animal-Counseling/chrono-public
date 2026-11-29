@@ -9,7 +9,7 @@ people and AI workers can share a ticket, with work and results visible to the t
 
 **Pre-launch.** A public deployment is pending. Follow the
 [engineering status and launch gates](docs/PROJECT_STATUS.md).
-The screenshots show a local Chrono build using one synthetic project.
+The screenshots show a local Chrono build with synthetic project data.
 
 [AI workers](#ai-workers) · [Replay and compare](#replay-and-compare) ·
 [Forecast and scenarios](#forecast-and-scenarios) ·
@@ -39,11 +39,12 @@ event trail and a deterministic fallback when an AI provider is unconfigured.
 
 ## Replay and compare
 
-Move the Temporal Rail to reconstruct an earlier board. Compare snapshots to
-see what was added, moved, re-estimated or reprioritized. Browse the recorded
-events in that interval and jump to the board at any listed event.
+Set A and B on the comparison rail to inspect two recorded snapshots. Overlay
+shows moved, added and removed tasks on one board. On wide screens you can
+view the snapshots side by side. Choose Changes to filter the differences,
+inspect individual events or jump back to a recorded moment.
 
-![Read-only historical board with a side panel listing changes between two sequences](assets/replay-compare.png)
+![Two handles select sequences 10 and 14; an overlay shows a moved task, a new task, a removed task and a priority change](assets/replay-compare.png)
 
 ## Forecast and scenarios
 
@@ -60,7 +61,10 @@ events in that interval and jump to the board at any listed event.
 
 Switch between Board, Table, Calendar and Dependencies. See who is online,
 queue edits while offline, recover rejected edits, and restore tasks from
-Trash. Each task has activity history derived from the project events.
+Trash. Open the command palette with Ctrl+K or ⌘K to find a task, switch
+views, or jump to a date or sequence. Shift-click or press X on board cards
+to select several tasks. A bulk edit can change their status, priority or
+assignees, or move them to trash. Undo appends reversing edits to the history.
 
 The private application also implements team invitations, verified-email
 signup and recovery, workspace data controls and billing. The hosted service
