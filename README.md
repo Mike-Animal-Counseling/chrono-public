@@ -50,16 +50,19 @@ inspect individual events or jump back to a recorded moment.
 
 - **Forecast delivery.** See the projected completion date, critical path and
   risk. The forecast uses task dependencies and working days, flags assignments
-  that exceed capacity, and gives the same result for the same inputs.
+  that exceed capacity, and gives the same result for the same inputs. The
+  adjustable forecast drawer compares Main with the active scenario.
 - **Rehearse a change.** Branch from the main plan, try changes in scope,
   staffing or estimates, then compare the result before applying the scenario
   to the live project.
 
-![Board beside the forecast panel showing the projected finish, launch target, risk and critical path](assets/forecast.png)
+![Forecast drawer comparing Main with a scenario, with finish dates, risk and a critical-path schedule](assets/forecast.png)
 
 ## Day-to-day collaboration
 
-Switch between Board, Table, Calendar and Dependencies. See who is online,
+Switch between Board, Table, Calendar and Dependencies. Sort across columns
+and group tasks in Table, or open the week and agenda views in Calendar.
+See who is online,
 queue edits while offline, recover rejected edits, and restore tasks from
 Trash. Open the command palette with Ctrl+K or ⌘K to find a task, switch
 views, or jump to a date or sequence. Shift-click or press X on board cards
