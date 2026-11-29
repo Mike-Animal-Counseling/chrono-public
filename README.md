@@ -42,7 +42,8 @@ event trail and a deterministic fallback when an AI provider is unconfigured.
 Set A and B on the comparison rail to inspect two recorded snapshots. Overlay
 shows moved, added and removed tasks on one board. On wide screens you can
 view the snapshots side by side. Choose Changes to filter the differences,
-inspect individual events or jump back to a recorded moment.
+inspect an event or jump back to its recorded moment. Filter the event stream
+by task, actor, or event type across the entire selected range.
 
 ![Two handles select sequences 10 and 14; an overlay shows a moved task, a new task, a removed task and a priority change](assets/replay-compare.png)
 
@@ -62,9 +63,10 @@ inspect individual events or jump back to a recorded moment.
 
 Switch between Board, Table, Calendar and Dependencies. Sort across columns
 and group tasks in Table, or open the week and agenda views in Calendar.
-See who is online,
-queue edits while offline, recover rejected edits, and restore tasks from
-Trash. Open the command palette with Ctrl+K or ⌘K to find a task, switch
+Filter and collapse board columns, edit task titles inline, and follow
+prerequisites in the dependency graph. Queued edits are marked on existing
+cards and appear in local recovery if they need attention. Restore deleted
+tasks from Trash. Open the command palette with Ctrl+K or ⌘K to find a task, switch
 views, or jump to a date or sequence. Shift-click or press X on board cards
 to select several tasks. A bulk edit can change their status, priority or
 assignees, or move them to trash. Undo appends reversing edits to the history.
