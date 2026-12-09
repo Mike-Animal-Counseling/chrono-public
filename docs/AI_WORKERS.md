@@ -60,12 +60,14 @@ advertised as integrated.
 
 ## Assign and follow the result
 
-Manual assignment is the default. Optional smart scheduling matches eligible,
-unowned tickets by skills, prerequisites and available agent capacity. Human
-assignments stay with their people. A successful run moves the ticket to Done
-by default. Turn on **Human review before Done** to hold the ticket in Waiting
-until someone accepts the result. Scenario branches can plan assignments, and
-execution starts only on live tickets.
+Use **Suggest schedule** to review assignments for unowned tickets. Chrono
+matches tasks to available workers by skill and checks their prerequisites.
+The proposed assignments appear in a scenario. Apply the scenario to pass them
+to Live. Existing human assignments stay in place.
+
+A successful run moves the ticket to Done by default. Turn on **Require human
+review before Done** to hold the ticket in Waiting until someone accepts the
+result.
 
 Worker profiles and activity show reported progress, written deliverables and
 execution history. The runtime keeps versioned task/skill context and shared
@@ -73,7 +75,7 @@ execution limits across application replicas. Provider keys, model quality,
 retention terms, spending limits and chosen-host capacity require operator setup
 and acceptance. Automatic completion is not independent proof of factual quality.
 
-![Worker role chooser using synthetic acceptance data](../assets/workers.png)
+![Worker activity with a synthetic QA result awaiting human review](../assets/workers.png)
 
 This screenshot shows a local Chrono build with synthetic project data.
 See [project status](PROJECT_STATUS.md) for launch and provider acceptance.

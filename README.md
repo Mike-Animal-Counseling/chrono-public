@@ -15,7 +15,9 @@ The screenshots show a local Chrono build with synthetic project data.
 [Forecast and scenarios](#forecast-and-scenarios) ·
 [Give feedback](https://github.com/Mike-Animal-Counseling/chrono-public/issues)
 
-![Chrono board with the Temporal Rail above four task columns and a project overview](assets/hero.png)
+![Live Harbor Release board with four task columns, target and forecast dates on the Temporal Rail, and risks in the Delivery inspector](assets/hero.png)
+
+[Watch the 25-second Harbor Release replay](assets/harbor-replay.webm).
 
 ## AI workers
 
@@ -23,10 +25,10 @@ Open **Workers**, choose one of 12 professions, and assign the worker from a
 live ticket. Each role comes with a playbook, skill modules and tool selection.
 Workers load skills as needed and report progress and written results.
 
-- **Assign and review work.** Assign tickets manually or enable smart
-  scheduling to match unassigned, unblocked work to skills and available
-  capacity. Require human review when you want someone to approve the result
-  before the ticket moves to Done.
+- **Assign and review work.** Assign a ticket directly, or use **Suggest
+  schedule** to review skill and capacity matches in a scenario. Proposed
+  assignments reach Live when a teammate applies the scenario. Human review
+  can hold results in Waiting until a teammate accepts them.
 - **Use connected context.** Built-in workers can read, search and analyze
   authorized sources. Connection availability depends on workspace setup and
   provider acceptance.
@@ -35,7 +37,9 @@ Workers load skills as needed and report progress and written results.
 event trail and a deterministic fallback when an AI provider is unconfigured.
 [See the worker setup, roles and connection limits](docs/AI_WORKERS.md).
 
-![Worker role chooser grouped by deliverable, with tool connection counts for each role](assets/workers.png)
+![Explain with links to the project events used as evidence](assets/explain.png)
+
+![AI Worker activity showing a QA result waiting for a human reviewer](assets/workers.png)
 
 ## Replay and compare
 
@@ -45,12 +49,14 @@ view the snapshots side by side. Choose Changes to filter the differences,
 inspect an event or jump back to its recorded moment. Filter the event stream
 by task, actor, or event type across the entire selected range.
 
-![Two handles select sequences 10 and 14; an overlay shows a moved task, a new task, a removed task and a priority change](assets/replay-compare.png)
+![The read-only board at a recorded event, with the first comparison point pinned on the Temporal Rail](assets/history.png)
+
+![A/B controls select two historical snapshots and an overlay highlights changes between them](assets/replay-compare.png)
 
 ## Forecast and scenarios
 
 - **Forecast delivery.** See the projected completion date, critical path and
-  risk. The forecast uses task dependencies and working days, flags assignments
+  risk. The forecast uses task dependencies and remaining estimates, flags assignments
   that exceed capacity, and gives the same result for the same inputs. The
   adjustable forecast drawer compares Main with the active scenario.
 - **Rehearse a change.** Branch from the main plan, try changes in scope,
