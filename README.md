@@ -59,6 +59,8 @@ by task, actor, or event type across the entire selected range.
   risk. The forecast uses task dependencies and remaining estimates, flags assignments
   that exceed capacity, and gives the same result for the same inputs. The
   adjustable forecast drawer compares Main with the active scenario.
+- **Trace delivery risks.** Open a critical-path, capacity or blocking risk
+  from Delivery to jump to Forecast and highlight the affected Board cards.
 - **Rehearse a change.** Branch from the main plan, try changes in scope,
   staffing or estimates, then compare the result before applying the scenario
   to the live project.
