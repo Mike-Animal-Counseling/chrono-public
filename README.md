@@ -9,15 +9,21 @@ people and AI workers can share a ticket, with work and results visible to the t
 
 **Pre-launch.** A public deployment is pending. Follow the
 [engineering status and launch gates](docs/PROJECT_STATUS.md).
-The screenshots show a local Chrono build with synthetic project data.
+
+## Launch demo
+
+Replay the Harbor Release board, compare two points in time, jump from a
+delivery risk to Forecast, and approve a result from an AI worker. The demo
+uses synthetic project data in a local Chrono build.
+
+[![Chrono launch demo showing the board, timeline, delivery forecasts, and AI worker review](assets/chrono-launch-demo.gif)](assets/chrono-launch-demo.mp4)
+
+[Full-resolution demo (26 sec, MP4)](assets/chrono-launch-demo.mp4) ·
+[Still image](assets/hero.png)
 
 [AI workers](#ai-workers) · [Replay and compare](#replay-and-compare) ·
 [Forecast and scenarios](#forecast-and-scenarios) ·
 [Give feedback](https://github.com/Mike-Animal-Counseling/chrono-public/issues)
-
-![Live Harbor Release board with four task columns, target and forecast dates on the Temporal Rail, and risks in the Delivery inspector](assets/hero.png)
-
-[Watch the 25-second Harbor Release replay](assets/harbor-replay.webm).
 
 ## AI workers
 
