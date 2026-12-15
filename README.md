@@ -18,8 +18,7 @@ uses synthetic project data in a local Chrono build.
 
 [![Chrono launch demo showing the board, timeline, delivery forecasts, and AI worker review](assets/chrono-launch-demo.gif)](assets/chrono-launch-demo.mp4)
 
-[Full-resolution demo (26 sec, MP4)](assets/chrono-launch-demo.mp4) ·
-[Still image](assets/hero.png)
+[Full-resolution demo (26 sec, MP4)](assets/chrono-launch-demo.mp4)
 
 [AI workers](#ai-workers) · [Replay and compare](#replay-and-compare) ·
 [Forecast and scenarios](#forecast-and-scenarios) ·
@@ -43,10 +42,6 @@ Workers load skills as needed and report progress and written results.
 event trail and a deterministic fallback when an AI provider is unconfigured.
 [See the worker setup, roles and connection limits](docs/AI_WORKERS.md).
 
-![Explain with links to the project events used as evidence](assets/explain.png)
-
-![AI Worker activity showing a QA result waiting for a human reviewer](assets/workers.png)
-
 ## Replay and compare
 
 Set A and B on the comparison rail to inspect two recorded snapshots. Overlay
@@ -54,10 +49,6 @@ shows moved, added and removed tasks on one board. On wide screens you can
 view the snapshots side by side. Choose Changes to filter the differences,
 inspect an event or jump back to its recorded moment. Filter the event stream
 by task, actor, or event type across the entire selected range.
-
-![The read-only board at a recorded event, with the first comparison point pinned on the Temporal Rail](assets/history.png)
-
-![A/B controls select two historical snapshots and an overlay highlights changes between them](assets/replay-compare.png)
 
 ## Forecast and scenarios
 
@@ -70,8 +61,6 @@ by task, actor, or event type across the entire selected range.
 - **Rehearse a change.** Branch from the main plan, try changes in scope,
   staffing or estimates, then compare the result before applying the scenario
   to the live project.
-
-![Forecast drawer comparing Main with a scenario, with finish dates, risk and a critical-path schedule](assets/forecast.png)
 
 ## Day-to-day collaboration
 
@@ -91,12 +80,7 @@ still needs email, payment and deployment acceptance.
 
 ## Built with
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white)
+Next.js, React, TypeScript, PostgreSQL, Prisma, and Vitest.
 
 An append-only event log drives board snapshots, diffs and scenario replay.
 The application source is private. This repository publishes the MIT-licensed
