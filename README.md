@@ -20,7 +20,8 @@ uses synthetic project data in a local Chrono build.
 
 [Full-resolution demo (26 sec, MP4)](assets/chrono-launch-demo.mp4)
 
-[AI workers](#ai-workers) · [Replay and compare](#replay-and-compare) ·
+[AI workers](#ai-workers) · [Project team](#project-team) ·
+[Replay and compare](#replay-and-compare) ·
 [Forecast and scenarios](#forecast-and-scenarios) ·
 [Give feedback](https://github.com/Mike-Animal-Counseling/chrono-public/issues)
 
@@ -41,6 +42,19 @@ Workers load skills as needed and report progress and written results.
 **AI Explain** answers questions about project changes, with references to the
 event trail and a deterministic fallback when an AI provider is unconfigured.
 [See the worker setup, roles and connection limits](docs/AI_WORKERS.md).
+
+## Project team
+
+Open the speech bubble on the board to see who is online. Filter the globe
+by team and move the clock forward to preview daylight and local working
+hours. Each person chooses whether to share a time zone.
+
+- **Start a conversation.** DM a teammate or a built-in AI worker, or bring
+  both into a group. Choose a worker to ask about a specific message. Only
+  that message goes to the configured AI service, along with role instructions.
+- **Find a time to meet.** Look for a shared half hour in the next seven
+  days, then draft a message or save a tentative calendar event. Suggestions
+  use shared working hours and do not check personal calendars.
 
 ## Replay and compare
 
