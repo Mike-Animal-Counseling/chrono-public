@@ -45,13 +45,21 @@ event trail and a deterministic fallback when an AI provider is unconfigured.
 
 ## Project team
 
-Open the speech bubble on the board to see who is online. Filter the globe
+Open **Messages** to chat alongside project tasks. Use **Globe** to see
+who is online. Filter the globe
 by team and move the clock forward to preview daylight and local working
 hours. Each person chooses whether to share a time zone.
 
 - **Start a conversation.** DM a teammate or a built-in AI worker, or bring
-  both into a group. Choose a worker to ask about a specific message. Only
-  that message goes to the configured AI service, along with role instructions.
+  both into a group. Search the conversation, reply to a message, share a
+  file or record a voice note. Read progress follows you across devices.
+- **Give a worker context.** Save notes with **Remember**. Choose whether
+  to include your notes, recent exchanges and linked task details when
+  asking the configured AI service a question.
+- **Delegate a handoff.** Review a brief and select up to three built-in
+  workers in order. Chrono creates linked tickets and shares the brief
+  with the chosen conversation. With a configured runner, each worker
+  can use the previous result once the preceding step is complete.
 - **Find a time to meet.** Look for a shared half hour in the next seven
   days, then draft a message or save a tentative calendar event. Suggestions
   use shared working hours and do not check personal calendars.
