@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <title>Chrono</title>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="#101113" stroke="#303238" stroke-width="2"/>
+  <path d="M10 32h44M17 25v14m30-14v14" stroke="#edeef0" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M32 15v34" stroke="#42c4be" stroke-width="5"/>
+</svg>
