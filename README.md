@@ -1,25 +1,8 @@
 # Chrono
 
-**Can we ship four days earlier?** Chrono lets software teams try a different
-schedule, turn conversations into tickets and review AI workers’ results
-in one project workspace.
+Plan releases, hand work across time zones and review AI teammates’ results in one project workspace.
 
-[![Watch the 28-second Chrono product tour](assets/chrono-tour.png)](assets/chrono-launch-demo.mp4)
-
-[Watch the product tour](assets/chrono-launch-demo.mp4) · 28 seconds, silent ·
-[Launch status](docs/PROJECT_STATUS.md)
-
-## Launch demo
-
-In this animated preview, the Harbor team tests an earlier release date
-without changing the live plan. A message becomes a rollback check. London
-hands it to New York, and a teammate reviews the AI worker’s findings.
-The project and people are fictional. Chrono is in pre-launch.
-
-[AI workers](#ai-workers) · [Project team](#project-team) ·
-[Replay and compare](#replay-and-compare) ·
-[Forecast and scenarios](#forecast-and-scenarios) ·
-[Give feedback](https://github.com/Mike-Animal-Counseling/chrono-public/issues)
+[![Watch Chrono’s 28-second animated product tour](assets/chrono-tour.png)](assets/chrono-launch-demo.mp4)
 
 ## AI workers
 
