@@ -4,7 +4,7 @@
   <p><strong>Plan releases across time zones with your team and AI workers.</strong></p>
 </div>
 
-[![Watch the 28-second Chrono product film. A release team tests an earlier date and reviews a rollback plan.](assets/chrono-tour.png)](assets/chrono-launch-demo.mp4)
+[![Chrono in motion — test a release date, hand over a ticket and review the result. Click for the full 28-second film with sound.](assets/chrono-preview.webp)](assets/chrono-launch-demo.mp4)
 
 **Product preview** · Hosted access is still in development. [Check launch status](docs/PROJECT_STATUS.md)
 
