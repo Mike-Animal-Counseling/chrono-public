@@ -1,24 +1,20 @@
 # Chrono
 
-A project workspace for software teams with a replayable timeline, delivery
-forecasts, and built-in AI workers you can assign to tickets.
+**Can we ship four days earlier?** Chrono lets software teams try a different
+schedule, turn conversations into tickets and review AI workers’ results
+in one project workspace.
 
-Scrub the Temporal Rail to see how the plan changed, compare two points in time,
-and try a different plan in a scenario before applying it. In the live board,
-people and AI workers can share a ticket, with work and results visible to the team.
+[![Watch the 28-second Chrono product tour](assets/chrono-tour.png)](assets/chrono-launch-demo.mp4)
 
-**Pre-launch.** A public deployment is pending. Follow the
-[engineering status and launch gates](docs/PROJECT_STATUS.md).
+[Watch the product tour](assets/chrono-launch-demo.mp4) · 28 seconds, silent ·
+[Launch status](docs/PROJECT_STATUS.md)
 
 ## Launch demo
 
-Replay the Harbor Release board, compare two points in time, jump from a
-delivery risk to Forecast, and approve a result from an AI worker. The demo
-uses synthetic project data in a local Chrono build.
-
-[![Chrono launch demo showing the board, timeline, delivery forecasts, and AI worker review](assets/chrono-launch-demo.gif)](assets/chrono-launch-demo.mp4)
-
-[Full-resolution demo (26 sec, MP4)](assets/chrono-launch-demo.mp4)
+In this animated preview, the Harbor team tests an earlier release date
+without changing the live plan. A message becomes a rollback check. London
+hands it to New York, and a teammate reviews the AI worker’s findings.
+The project and people are fictional. Chrono is in pre-launch.
 
 [AI workers](#ai-workers) · [Project team](#project-team) ·
 [Replay and compare](#replay-and-compare) ·
@@ -38,6 +34,10 @@ Workers load skills as needed and report progress and written results.
 - **Use connected context.** Built-in workers can read, search and analyze
   authorized sources. Connection availability depends on workspace setup and
   provider acceptance.
+
+In the development build, **Activity** puts results awaiting review first.
+Open a result to read it alongside its ticket, stop an active run or retry
+a failed one. Project controls limit daily calls and reserved output tokens for built-in workers and worker chat.
 
 **AI Explain** answers questions about project changes, with references to the
 event trail and a deterministic fallback when an AI provider is unconfigured.
@@ -63,6 +63,10 @@ hours. Each person chooses whether to share a time zone.
 - **Find a time to meet.** Look for a shared half hour in the next seven
   days, then draft a message or save a tentative calendar event. Suggestions
   use shared working hours and do not check personal calendars.
+
+The development build also links reviewed tasks to their source messages.
+Record a decision in the conversation, revise it as plans change, then draft
+a shift handover for a teammate to accept.
 
 ## Replay and compare
 
